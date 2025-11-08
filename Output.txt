@@ -1,0 +1,904 @@
+Proc1: Cycle 0 - 0 is multiple of 3
+Proc1: Cycle 1
+Proc1: Cycle 2
+Proc1: Cycle 3 - 3 is multiple of 3
+Proc1: Cycle 4
+Proc1: Cycle 5
+Proc1: Cycle 6 - 6 is multiple of 3
+Proc1: Cycle 7
+Proc1: Cycle 8
+Proc1: Cycle 9 - 9 is multiple of 3
+Proc1: Cycle 10
+Proc1: Cycle 11
+Proc1: Cycle 12 - 12 is multiple of 3
+Proc1: Cycle 13
+Proc1: Cycle 14
+Proc1: Cycle 15 - 15 is multiple of 3
+Proc1: Cycle 16
+Proc1: Cycle 17
+Proc1: Cycle 18 - 18 is multiple of 3
+Proc1: Cycle 19
+Proc1: Cycle 20
+Proc1: Cycle 21 - 21 is multiple of 3
+Proc1: Cycle 22
+Proc1: Cycle 23
+Proc1: Cycle 24 - 24 is multiple of 3
+Proc1: Cycle 25
+Proc1: Cycle 26
+Proc1: Cycle 27 - 27 is multiple of 3
+Proc1: Cycle 28
+Proc1: Cycle 29
+Proc1: Cycle 30 - 30 is multiple of 3
+Proc1: Cycle 31
+Proc1: Cycle 32
+Proc1: Cycle 33 - 33 is multiple of 3
+Proc1: Cycle 34
+Proc1: Cycle 35
+Proc1: Cycle 36 - 36 is multiple of 3
+Proc1: Cycle 37
+Proc1: Cycle 38
+Proc1: Cycle 39 - 39 is multiple of 3
+Proc1: Cycle 40
+Proc1: Cycle 41
+Proc1: Cycle 42 - 42 is multiple of 3
+Proc1: Cycle 43
+Proc1: Cycle 44
+Proc1: Cycle 45 - 45 is multiple of 3
+Proc1: Cycle 46
+Proc1: Cycle 47
+Proc1: Cycle 48 - 48 is multiple of 3
+Proc1: Cycle 49
+Proc1: Cycle 50
+Proc1: Cycle 51 - 51 is multiple of 3
+Proc1: Cycle 52
+Proc1: Cycle 53
+Proc1: Cycle 54 - 54 is multiple of 3
+Proc1: Cycle 55
+Proc1: Cycle 56
+Proc1: Cycle 57 - 57 is multiple of 3
+Proc1: Cycle 58
+Proc1: Cycle 59
+Proc1: Cycle 60 - 60 is multiple of 3
+Proc1: Cycle 61
+Proc1: Cycle 62
+Proc1: Cycle 63 - 63 is multiple of 3
+Proc1: Cycle 64
+Proc1: Cycle 65
+Proc1: Cycle 66 - 66 is multiple of 3
+Proc1: Cycle 67
+Proc1: Cycle 68
+Proc1: Cycle 69 - 69 is multiple of 3
+Proc1: Cycle 70
+Proc1: Cycle 71
+Proc1: Cycle 72 - 72 is multiple of 3
+Proc1: Cycle 73
+Proc1: Cycle 74
+Proc1: Cycle 75 - 75 is multiple of 3
+Proc1: Cycle 76
+Proc1: Cycle 77
+Proc1: Cycle 78 - 78 is multiple of 3
+Proc1: Cycle 79
+Proc1: Cycle 80
+Proc1: Cycle 81 - 81 is multiple of 3
+Proc1: Cycle 82
+Proc1: Cycle 83
+Proc1: Cycle 84 - 84 is multiple of 3
+Proc1: Cycle 85
+Proc1: Cycle 86
+Proc1: Cycle 87 - 87 is multiple of 3
+Proc1: Cycle 88
+Proc1: Cycle 89
+Proc1: Cycle 90 - 90 is multiple of 3
+Proc1: Cycle 91
+Proc1: Cycle 92
+Proc1: Cycle 93 - 93 is multiple of 3
+Proc1: Cycle 94
+Proc1: Cycle 95
+Proc1: Cycle 96 - 96 is multiple of 3
+Proc1: Cycle 97
+Proc1: Cycle 98
+Proc1: Cycle 99 - 99 is multiple of 3
+Proc2: Counter 0 - 0 is multiple of 3
+Proc1: Cycle 100
+Proc2: Counter -1
+Proc1: Cycle 101
+Proc2: Counter -2
+Proc1: Cycle 102 - 102 is multiple of 3
+Proc2: Counter -3 - -3 is multiple of 3
+Proc1: Cycle 103
+Proc2: Counter -4
+Proc1: Cycle 104
+Proc2: Counter -5
+Proc1: Cycle 105 - 105 is multiple of 3
+Proc2: Counter -6 - -6 is multiple of 3
+Proc1: Cycle 106
+Proc2: Counter -7
+Proc1: Cycle 107
+Proc2: Counter -8
+Proc1: Cycle 108 - 108 is multiple of 3
+Proc2: Counter -9 - -9 is multiple of 3
+Proc1: Cycle 109
+Proc2: Counter -10
+Proc1: Cycle 110
+Proc2: Counter -11
+Proc1: Cycle 111 - 111 is multiple of 3
+Proc2: Counter -12 - -12 is multiple of 3
+Proc1: Cycle 112
+Proc2: Counter -13
+Proc1: Cycle 113
+Proc2: Counter -14
+Proc1: Cycle 114 - 114 is multiple of 3
+Proc2: Counter -15 - -15 is multiple of 3
+Proc1: Cycle 115
+Proc2: Counter -16
+Proc1: Cycle 116
+Proc2: Counter -17
+Proc1: Cycle 117 - 117 is multiple of 3
+Proc2: Counter -18 - -18 is multiple of 3
+Proc1: Cycle 118
+Proc2: Counter -19
+Proc1: Cycle 119
+Proc2: Counter -20
+Proc1: Cycle 120 - 120 is multiple of 3
+Proc2: Counter -21 - -21 is multiple of 3
+Proc1: Cycle 121
+Proc2: Counter -22
+Proc1: Cycle 122
+Proc2: Counter -23
+Proc1: Cycle 123 - 123 is multiple of 3
+Proc2: Counter -24 - -24 is multiple of 3
+Proc1: Cycle 124
+Proc2: Counter -25
+Proc1: Cycle 125
+Proc2: Counter -26
+Proc1: Cycle 126 - 126 is multiple of 3
+Proc2: Counter -27 - -27 is multiple of 3
+Proc1: Cycle 127
+Proc2: Counter -28
+Proc1: Cycle 128
+Proc2: Counter -29
+Proc1: Cycle 129 - 129 is multiple of 3
+Proc2: Counter -30 - -30 is multiple of 3
+Proc1: Cycle 130
+Proc2: Counter -31
+Proc1: Cycle 131
+Proc2: Counter -32
+Proc1: Cycle 132 - 132 is multiple of 3
+Proc2: Counter -33 - -33 is multiple of 3
+Proc1: Cycle 133
+Proc2: Counter -34
+Proc1: Cycle 134
+Proc2: Counter -35
+Proc1: Cycle 135 - 135 is multiple of 3
+Proc2: Counter -36 - -36 is multiple of 3
+Proc1: Cycle 136
+Proc2: Counter -37
+Proc1: Cycle 137
+Proc2: Counter -38
+Proc1: Cycle 138 - 138 is multiple of 3
+Proc2: Counter -39 - -39 is multiple of 3
+Proc1: Cycle 139
+Proc2: Counter -40
+Proc1: Cycle 140
+Proc2: Counter -41
+Proc1: Cycle 141 - 141 is multiple of 3
+Proc2: Counter -42 - -42 is multiple of 3
+Proc1: Cycle 142
+Proc2: Counter -43
+Proc1: Cycle 143
+Proc2: Counter -44
+Proc1: Cycle 144 - 144 is multiple of 3
+Proc2: Counter -45 - -45 is multiple of 3
+Proc1: Cycle 145
+Proc2: Counter -46
+Proc1: Cycle 146
+Proc2: Counter -47
+Proc1: Cycle 147 - 147 is multiple of 3
+Proc2: Counter -48 - -48 is multiple of 3
+Proc1: Cycle 148
+Proc2: Counter -49
+Proc1: Cycle 149
+Proc2: Counter -50
+Proc1: Cycle 150 - 150 is multiple of 3
+Proc2: Counter -51 - -51 is multiple of 3
+Proc1: Cycle 151
+Proc2: Counter -52
+Proc1: Cycle 152
+Proc2: Counter -53
+Proc1: Cycle 153 - 153 is multiple of 3
+Proc2: Counter -54 - -54 is multiple of 3
+Proc1: Cycle 154
+Proc2: Counter -55
+Proc1: Cycle 155
+Proc2: Counter -56
+Proc1: Cycle 156 - 156 is multiple of 3
+Proc2: Counter -57 - -57 is multiple of 3
+Proc1: Cycle 157
+Proc2: Counter -58
+Proc1: Cycle 158
+Proc2: Counter -59
+Proc1: Cycle 159 - 159 is multiple of 3
+Proc2: Counter -60 - -60 is multiple of 3
+Proc1: Cycle 160
+Proc2: Counter -61
+Proc1: Cycle 161
+Proc2: Counter -62
+Proc1: Cycle 162 - 162 is multiple of 3
+Proc2: Counter -63 - -63 is multiple of 3
+Proc1: Cycle 163
+Proc2: Counter -64
+Proc1: Cycle 164
+Proc2: Counter -65
+Proc1: Cycle 165 - 165 is multiple of 3
+Proc2: Counter -66 - -66 is multiple of 3
+Proc1: Cycle 166
+Proc2: Counter -67
+Proc1: Cycle 167
+Proc2: Counter -68
+Proc1: Cycle 168 - 168 is multiple of 3
+Proc2: Counter -69 - -69 is multiple of 3
+Proc1: Cycle 169
+Proc2: Counter -70
+Proc1: Cycle 170
+Proc2: Counter -71
+Proc1: Cycle 171 - 171 is multiple of 3
+Proc2: Counter -72 - -72 is multiple of 3
+Proc1: Cycle 172
+Proc2: Counter -73
+Proc1: Cycle 173
+Proc2: Counter -74
+Proc1: Cycle 174 - 174 is multiple of 3
+Proc2: Counter -75 - -75 is multiple of 3
+Proc1: Cycle 175
+Proc2: Counter -76
+Proc1: Cycle 176
+Proc2: Counter -77
+Proc1: Cycle 177 - 177 is multiple of 3
+Proc2: Counter -78 - -78 is multiple of 3
+Proc1: Cycle 178
+Proc2: Counter -79
+Proc1: Cycle 179
+Proc2: Counter -80
+Proc1: Cycle 180 - 180 is multiple of 3
+Proc2: Counter -81 - -81 is multiple of 3
+Proc1: Cycle 181
+Proc2: Counter -82
+Proc1: Cycle 182
+Proc2: Counter -83
+Proc1: Cycle 183 - 183 is multiple of 3
+Proc2: Counter -84 - -84 is multiple of 3
+Proc1: Cycle 184
+Proc2: Counter -85
+Proc1: Cycle 185
+Proc2: Counter -86
+Proc1: Cycle 186 - 186 is multiple of 3
+Proc2: Counter -87 - -87 is multiple of 3
+Proc1: Cycle 187
+Proc2: Counter -88
+Proc1: Cycle 188
+Proc2: Counter -89
+Proc1: Cycle 189 - 189 is multiple of 3
+Proc2: Counter -90 - -90 is multiple of 3
+Proc1: Cycle 190
+Proc2: Counter -91
+Proc1: Cycle 191
+Proc2: Counter -92
+Proc1: Cycle 192 - 192 is multiple of 3
+Proc2: Counter -93 - -93 is multiple of 3
+Proc1: Cycle 193
+Proc2: Counter -94
+Proc1: Cycle 194
+Proc2: Counter -95
+Proc1: Cycle 195 - 195 is multiple of 3
+Proc2: Counter -96 - -96 is multiple of 3
+Proc1: Cycle 196
+Proc2: Counter -97
+Proc1: Cycle 197
+Proc2: Counter -98
+Proc1: Cycle 198 - 198 is multiple of 3
+Proc2: Counter -99 - -99 is multiple of 3
+Proc1: Cycle 199
+Proc2: Counter -100
+Proc1: Cycle 200
+Proc2: Counter -101
+Proc1: Cycle 201 - 201 is multiple of 3
+Proc2: Counter -102 - -102 is multiple of 3
+Proc1: Cycle 202
+Proc2: Counter -103
+Proc1: Cycle 203
+Proc2: Counter -104
+Proc1: Cycle 204 - 204 is multiple of 3
+Proc1: Cycle 205
+Proc2: Counter -105 - -105 is multiple of 3
+Proc1: Cycle 206
+Proc2: Counter -106
+Proc1: Cycle 207 - 207 is multiple of 3
+Proc2: Counter -107
+Proc1: Cycle 208
+Proc2: Counter -108 - -108 is multiple of 3
+Proc1: Cycle 209
+Proc2: Counter -109
+Proc2: Counter -110
+Proc1: Cycle 210 - 210 is multiple of 3
+Proc2: Counter -111 - -111 is multiple of 3
+Proc1: Cycle 211
+Proc2: Counter -112
+Proc1: Cycle 212
+Proc2: Counter -113
+Proc1: Cycle 213 - 213 is multiple of 3
+Proc2: Counter -114 - -114 is multiple of 3
+Proc1: Cycle 214
+Proc2: Counter -115
+Proc1: Cycle 215
+Proc1: Cycle 216 - 216 is multiple of 3
+Proc2: Counter -116
+Proc1: Cycle 217
+Proc2: Counter -117 - -117 is multiple of 3
+Proc1: Cycle 218
+Proc2: Counter -118
+Proc1: Cycle 219 - 219 is multiple of 3
+Proc2: Counter -119
+Proc1: Cycle 220
+Proc2: Counter -120 - -120 is multiple of 3
+Proc1: Cycle 221
+Proc2: Counter -121
+Proc1: Cycle 222 - 222 is multiple of 3
+Proc2: Counter -122
+Proc1: Cycle 223
+Proc2: Counter -123 - -123 is multiple of 3
+Proc1: Cycle 224
+Proc2: Counter -124
+Proc1: Cycle 225 - 225 is multiple of 3
+Proc2: Counter -125
+Proc1: Cycle 226
+Proc2: Counter -126 - -126 is multiple of 3
+Proc1: Cycle 227
+Proc2: Counter -127
+Proc1: Cycle 228 - 228 is multiple of 3
+Proc2: Counter -128
+Proc1: Cycle 229
+Proc2: Counter -129 - -129 is multiple of 3
+Proc1: Cycle 230
+Proc2: Counter -130
+Proc1: Cycle 231 - 231 is multiple of 3
+Proc2: Counter -131
+Proc1: Cycle 232
+Proc2: Counter -132 - -132 is multiple of 3
+Proc1: Cycle 233
+Proc2: Counter -133
+Proc1: Cycle 234 - 234 is multiple of 3
+Proc2: Counter -134
+Proc1: Cycle 235
+Proc2: Counter -135 - -135 is multiple of 3
+Proc1: Cycle 236
+Proc2: Counter -136
+Proc1: Cycle 237 - 237 is multiple of 3
+Proc2: Counter -137
+Proc1: Cycle 238
+Proc2: Counter -138 - -138 is multiple of 3
+Proc1: Cycle 239
+Proc2: Counter -139
+Proc1: Cycle 240 - 240 is multiple of 3
+Proc2: Counter -140
+Proc1: Cycle 241
+Proc2: Counter -141 - -141 is multiple of 3
+Proc1: Cycle 242
+Proc2: Counter -142
+Proc1: Cycle 243 - 243 is multiple of 3
+Proc2: Counter -143
+Proc2: Counter -144 - -144 is multiple of 3
+Proc1: Cycle 244
+Proc2: Counter -145
+Proc1: Cycle 245
+Proc2: Counter -146
+Proc1: Cycle 246 - 246 is multiple of 3
+Proc2: Counter -147 - -147 is multiple of 3
+Proc1: Cycle 247
+Proc2: Counter -148
+Proc1: Cycle 248
+Proc2: Counter -149
+Proc1: Cycle 249 - 249 is multiple of 3
+Proc2: Counter -150 - -150 is multiple of 3
+Proc1: Cycle 250
+Proc2: Counter -151
+Proc1: Cycle 251
+Proc2: Counter -152
+Proc1: Cycle 252 - 252 is multiple of 3
+Proc2: Counter -153 - -153 is multiple of 3
+Proc1: Cycle 253
+Proc2: Counter -154
+Proc1: Cycle 254
+Proc2: Counter -155
+Proc1: Cycle 255 - 255 is multiple of 3
+Proc2: Counter -156 - -156 is multiple of 3
+Proc1: Cycle 256
+Proc2: Counter -157
+Proc1: Cycle 257
+Proc2: Counter -158
+Proc1: Cycle 258 - 258 is multiple of 3
+Proc2: Counter -159 - -159 is multiple of 3
+Proc1: Cycle 259
+Proc2: Counter -160
+Proc1: Cycle 260
+Proc2: Counter -161
+Proc1: Cycle 261 - 261 is multiple of 3
+Proc2: Counter -162 - -162 is multiple of 3
+Proc1: Cycle 262
+Proc2: Counter -163
+Proc1: Cycle 263
+Proc2: Counter -164
+Proc1: Cycle 264 - 264 is multiple of 3
+Proc2: Counter -165 - -165 is multiple of 3
+Proc1: Cycle 265
+Proc2: Counter -166
+Proc1: Cycle 266
+Proc2: Counter -167
+Proc1: Cycle 267 - 267 is multiple of 3
+Proc2: Counter -168 - -168 is multiple of 3
+Proc1: Cycle 268
+Proc2: Counter -169
+Proc1: Cycle 269
+Proc1: Cycle 270 - 270 is multiple of 3
+Proc2: Counter -170
+Proc1: Cycle 271
+Proc2: Counter -171 - -171 is multiple of 3
+Proc1: Cycle 272
+Proc2: Counter -172
+Proc1: Cycle 273 - 273 is multiple of 3
+Proc2: Counter -173
+Proc1: Cycle 274
+Proc2: Counter -174 - -174 is multiple of 3
+Proc1: Cycle 275
+Proc2: Counter -175
+Proc1: Cycle 276 - 276 is multiple of 3
+Proc2: Counter -176
+Proc1: Cycle 277
+Proc2: Counter -177 - -177 is multiple of 3
+Proc1: Cycle 278
+Proc2: Counter -178
+Proc1: Cycle 279 - 279 is multiple of 3
+Proc2: Counter -179
+Proc1: Cycle 280
+Proc2: Counter -180 - -180 is multiple of 3
+Proc1: Cycle 281
+Proc2: Counter -181
+Proc1: Cycle 282 - 282 is multiple of 3
+Proc2: Counter -182
+Proc1: Cycle 283
+Proc2: Counter -183 - -183 is multiple of 3
+Proc2: Counter -184
+Proc1: Cycle 284
+Proc2: Counter -185
+Proc1: Cycle 285 - 285 is multiple of 3
+Proc2: Counter -186 - -186 is multiple of 3
+Proc1: Cycle 286
+Proc2: Counter -187
+Proc1: Cycle 287
+Proc2: Counter -188
+Proc1: Cycle 288 - 288 is multiple of 3
+Proc2: Counter -189 - -189 is multiple of 3
+Proc1: Cycle 289
+Proc2: Counter -190
+Proc1: Cycle 290
+Proc2: Counter -191
+Proc1: Cycle 291 - 291 is multiple of 3
+Proc2: Counter -192 - -192 is multiple of 3
+Proc1: Cycle 292
+Proc2: Counter -193
+Proc1: Cycle 293
+Proc2: Counter -194
+Proc1: Cycle 294 - 294 is multiple of 3
+Proc2: Counter -195 - -195 is multiple of 3
+Proc1: Cycle 295
+Proc2: Counter -196
+Proc1: Cycle 296
+Proc2: Counter -197
+Proc1: Cycle 297 - 297 is multiple of 3
+Proc2: Counter -198 - -198 is multiple of 3
+Proc1: Cycle 298
+Proc2: Counter -199
+Proc1: Cycle 299
+Proc2: Counter -200
+Proc1: Cycle 300 - 300 is multiple of 3
+Proc2: Counter -201 - -201 is multiple of 3
+Proc1: Cycle 301
+Proc1: Cycle 302
+Proc2: Counter -202
+Proc1: Cycle 303 - 303 is multiple of 3
+Proc2: Counter -203
+Proc2: Counter -204 - -204 is multiple of 3
+Proc1: Cycle 304
+Proc2: Counter -205
+Proc1: Cycle 305
+Proc2: Counter -206
+Proc1: Cycle 306 - 306 is multiple of 3
+Proc2: Counter -207 - -207 is multiple of 3
+Proc1: Cycle 307
+Proc2: Counter -208
+Proc1: Cycle 308
+Proc2: Counter -209
+Proc1: Cycle 309 - 309 is multiple of 3
+Proc2: Counter -210 - -210 is multiple of 3
+Proc1: Cycle 310
+Proc2: Counter -211
+Proc1: Cycle 311
+Proc2: Counter -212
+Proc1: Cycle 312 - 312 is multiple of 3
+Proc2: Counter -213 - -213 is multiple of 3
+Proc1: Cycle 313
+Proc2: Counter -214
+Proc1: Cycle 314
+Proc2: Counter -215
+Proc1: Cycle 315 - 315 is multiple of 3
+Proc2: Counter -216 - -216 is multiple of 3
+Proc1: Cycle 316
+Proc2: Counter -217
+Proc1: Cycle 317
+Proc2: Counter -218
+Proc1: Cycle 318 - 318 is multiple of 3
+Proc2: Counter -219 - -219 is multiple of 3
+Proc1: Cycle 319
+Proc2: Counter -220
+Proc1: Cycle 320
+Proc2: Counter -221
+Proc1: Cycle 321 - 321 is multiple of 3
+Proc2: Counter -222 - -222 is multiple of 3
+Proc1: Cycle 322
+Proc2: Counter -223
+Proc1: Cycle 323
+Proc2: Counter -224
+Proc1: Cycle 324 - 324 is multiple of 3
+Proc2: Counter -225 - -225 is multiple of 3
+Proc1: Cycle 325
+Proc2: Counter -226
+Proc1: Cycle 326
+Proc1: Cycle 327 - 327 is multiple of 3
+Proc2: Counter -227
+Proc1: Cycle 328
+Proc2: Counter -228 - -228 is multiple of 3
+Proc1: Cycle 329
+Proc2: Counter -229
+Proc1: Cycle 330 - 330 is multiple of 3
+Proc2: Counter -230
+Proc1: Cycle 331
+Proc2: Counter -231 - -231 is multiple of 3
+Proc1: Cycle 332
+Proc2: Counter -232
+Proc1: Cycle 333 - 333 is multiple of 3
+Proc2: Counter -233
+Proc2: Counter -234 - -234 is multiple of 3
+Proc1: Cycle 334
+Proc2: Counter -235
+Proc1: Cycle 335
+Proc2: Counter -236
+Proc1: Cycle 336 - 336 is multiple of 3
+Proc2: Counter -237 - -237 is multiple of 3
+Proc1: Cycle 337
+Proc1: Cycle 338
+Proc2: Counter -238
+Proc1: Cycle 339 - 339 is multiple of 3
+Proc2: Counter -239
+Proc1: Cycle 340
+Proc2: Counter -240 - -240 is multiple of 3
+Proc1: Cycle 341
+Proc2: Counter -241
+Proc1: Cycle 342 - 342 is multiple of 3
+Proc2: Counter -242
+Proc1: Cycle 343
+Proc2: Counter -243 - -243 is multiple of 3
+Proc1: Cycle 344
+Proc2: Counter -244
+Proc1: Cycle 345 - 345 is multiple of 3
+Proc2: Counter -245
+Proc1: Cycle 346
+Proc2: Counter -246 - -246 is multiple of 3
+Proc1: Cycle 347
+Proc2: Counter -247
+Proc1: Cycle 348 - 348 is multiple of 3
+Proc2: Counter -248
+Proc2: Counter -249 - -249 is multiple of 3
+Proc1: Cycle 349
+Proc2: Counter -250
+Proc1: Cycle 350
+Proc2: Counter -251
+Proc1: Cycle 351 - 351 is multiple of 3
+Proc2: Counter -252 - -252 is multiple of 3
+Proc1: Cycle 352
+Proc2: Counter -253
+Proc1: Cycle 353
+Proc2: Counter -254
+Proc1: Cycle 354 - 354 is multiple of 3
+Proc2: Counter -255 - -255 is multiple of 3
+Proc1: Cycle 355
+Proc2: Counter -256
+Proc1: Cycle 356
+Proc2: Counter -257
+Proc1: Cycle 357 - 357 is multiple of 3
+Proc2: Counter -258 - -258 is multiple of 3
+Proc1: Cycle 358
+Proc2: Counter -259
+Proc1: Cycle 359
+Proc2: Counter -260
+Proc1: Cycle 360 - 360 is multiple of 3
+Proc2: Counter -261 - -261 is multiple of 3
+Proc1: Cycle 361
+Proc2: Counter -262
+Proc1: Cycle 362
+Proc2: Counter -263
+Proc1: Cycle 363 - 363 is multiple of 3
+Proc2: Counter -264 - -264 is multiple of 3
+Proc1: Cycle 364
+Proc2: Counter -265
+Proc1: Cycle 365
+Proc2: Counter -266
+Proc1: Cycle 366 - 366 is multiple of 3
+Proc2: Counter -267 - -267 is multiple of 3
+Proc1: Cycle 367
+Proc2: Counter -268
+Proc1: Cycle 368
+Proc2: Counter -269
+Proc1: Cycle 369 - 369 is multiple of 3
+Proc2: Counter -270 - -270 is multiple of 3
+Proc1: Cycle 370
+Proc2: Counter -271
+Proc1: Cycle 371
+Proc2: Counter -272
+Proc1: Cycle 372 - 372 is multiple of 3
+Proc2: Counter -273 - -273 is multiple of 3
+Proc1: Cycle 373
+Proc2: Counter -274
+Proc1: Cycle 374
+Proc2: Counter -275
+Proc1: Cycle 375 - 375 is multiple of 3
+Proc2: Counter -276 - -276 is multiple of 3
+Proc1: Cycle 376
+Proc2: Counter -277
+Proc1: Cycle 377
+Proc2: Counter -278
+Proc1: Cycle 378 - 378 is multiple of 3
+Proc2: Counter -279 - -279 is multiple of 3
+Proc1: Cycle 379
+Proc2: Counter -280
+Proc1: Cycle 380
+Proc2: Counter -281
+Proc1: Cycle 381 - 381 is multiple of 3
+Proc2: Counter -282 - -282 is multiple of 3
+Proc1: Cycle 382
+Proc2: Counter -283
+Proc1: Cycle 383
+Proc2: Counter -284
+Proc1: Cycle 384 - 384 is multiple of 3
+Proc2: Counter -285 - -285 is multiple of 3
+Proc1: Cycle 385
+Proc2: Counter -286
+Proc1: Cycle 386
+Proc2: Counter -287
+Proc1: Cycle 387 - 387 is multiple of 3
+Proc2: Counter -288 - -288 is multiple of 3
+Proc1: Cycle 388
+Proc1: Cycle 389
+Proc2: Counter -289
+Proc2: Counter -290
+Proc1: Cycle 390 - 390 is multiple of 3
+Proc2: Counter -291 - -291 is multiple of 3
+Proc1: Cycle 391
+Proc2: Counter -292
+Proc1: Cycle 392
+Proc2: Counter -293
+Proc1: Cycle 393 - 393 is multiple of 3
+Proc1: Cycle 394
+Proc2: Counter -294 - -294 is multiple of 3
+Proc1: Cycle 395
+Proc2: Counter -295
+Proc1: Cycle 396 - 396 is multiple of 3
+Proc2: Counter -296
+Proc1: Cycle 397
+Proc2: Counter -297 - -297 is multiple of 3
+Proc1: Cycle 398
+Proc2: Counter -298
+Proc1: Cycle 399 - 399 is multiple of 3
+Proc2: Counter -299
+Proc1: Cycle 400
+Proc2: Counter -300 - -300 is multiple of 3
+Proc1: Cycle 401
+Proc2: Counter -301
+Proc1: Cycle 402 - 402 is multiple of 3
+Proc2: Counter -302
+Proc1: Cycle 403
+Proc2: Counter -303 - -303 is multiple of 3
+Proc1: Cycle 404
+Proc2: Counter -304
+Proc1: Cycle 405 - 405 is multiple of 3
+Proc2: Counter -305
+Proc1: Cycle 406
+Proc2: Counter -306 - -306 is multiple of 3
+Proc1: Cycle 407
+Proc2: Counter -307
+Proc1: Cycle 408 - 408 is multiple of 3
+Proc2: Counter -308
+Proc1: Cycle 409
+Proc2: Counter -309 - -309 is multiple of 3
+Proc1: Cycle 410
+Proc2: Counter -310
+Proc1: Cycle 411 - 411 is multiple of 3
+Proc2: Counter -311
+Proc1: Cycle 412
+Proc2: Counter -312 - -312 is multiple of 3
+Proc1: Cycle 413
+Proc2: Counter -313
+Proc1: Cycle 414 - 414 is multiple of 3
+Proc2: Counter -314
+Proc1: Cycle 415
+Proc2: Counter -315 - -315 is multiple of 3
+Proc1: Cycle 416
+Proc2: Counter -316
+Proc1: Cycle 417 - 417 is multiple of 3
+Proc2: Counter -317
+Proc1: Cycle 418
+Proc2: Counter -318 - -318 is multiple of 3
+Proc1: Cycle 419
+Proc2: Counter -319
+Proc1: Cycle 420 - 420 is multiple of 3
+Proc2: Counter -320
+Proc1: Cycle 421
+Proc2: Counter -321 - -321 is multiple of 3
+Proc1: Cycle 422
+Proc2: Counter -322
+Proc1: Cycle 423 - 423 is multiple of 3
+Proc2: Counter -323
+Proc1: Cycle 424
+Proc2: Counter -324 - -324 is multiple of 3
+Proc1: Cycle 425
+Proc2: Counter -325
+Proc1: Cycle 426 - 426 is multiple of 3
+Proc2: Counter -326
+Proc1: Cycle 427
+Proc2: Counter -327 - -327 is multiple of 3
+Proc1: Cycle 428
+Proc2: Counter -328
+Proc1: Cycle 429 - 429 is multiple of 3
+Proc2: Counter -329
+Proc1: Cycle 430
+Proc2: Counter -330 - -330 is multiple of 3
+Proc1: Cycle 431
+Proc2: Counter -331
+Proc1: Cycle 432 - 432 is multiple of 3
+Proc2: Counter -332
+Proc1: Cycle 433
+Proc2: Counter -333 - -333 is multiple of 3
+Proc1: Cycle 434
+Proc2: Counter -334
+Proc1: Cycle 435 - 435 is multiple of 3
+Proc2: Counter -335
+Proc1: Cycle 436
+Proc2: Counter -336 - -336 is multiple of 3
+Proc1: Cycle 437
+Proc2: Counter -337
+Proc1: Cycle 438 - 438 is multiple of 3
+Proc2: Counter -338
+Proc1: Cycle 439
+Proc2: Counter -339 - -339 is multiple of 3
+Proc1: Cycle 440
+Proc2: Counter -340
+Proc1: Cycle 441 - 441 is multiple of 3
+Proc2: Counter -341
+Proc1: Cycle 442
+Proc2: Counter -342 - -342 is multiple of 3
+Proc1: Cycle 443
+Proc2: Counter -343
+Proc1: Cycle 444 - 444 is multiple of 3
+Proc2: Counter -344
+Proc1: Cycle 445
+Proc2: Counter -345 - -345 is multiple of 3
+Proc1: Cycle 446
+Proc2: Counter -346
+Proc1: Cycle 447 - 447 is multiple of 3
+Proc2: Counter -347
+Proc1: Cycle 448
+Proc2: Counter -348 - -348 is multiple of 3
+Proc1: Cycle 449
+Proc2: Counter -349
+Proc1: Cycle 450 - 450 is multiple of 3
+Proc2: Counter -350
+Proc1: Cycle 451
+Proc2: Counter -351 - -351 is multiple of 3
+Proc1: Cycle 452
+Proc2: Counter -352
+Proc1: Cycle 453 - 453 is multiple of 3
+Proc2: Counter -353
+Proc1: Cycle 454
+Proc2: Counter -354 - -354 is multiple of 3
+Proc1: Cycle 455
+Proc2: Counter -355
+Proc1: Cycle 456 - 456 is multiple of 3
+Proc2: Counter -356
+Proc1: Cycle 457
+Proc2: Counter -357 - -357 is multiple of 3
+Proc1: Cycle 458
+Proc2: Counter -358
+Proc1: Cycle 459 - 459 is multiple of 3
+Proc2: Counter -359
+Proc1: Cycle 460
+Proc2: Counter -360 - -360 is multiple of 3
+Proc1: Cycle 461
+Proc2: Counter -361
+Proc1: Cycle 462 - 462 is multiple of 3
+Proc2: Counter -362
+Proc1: Cycle 463
+Proc2: Counter -363 - -363 is multiple of 3
+Proc1: Cycle 464
+Proc2: Counter -364
+Proc1: Cycle 465 - 465 is multiple of 3
+Proc2: Counter -365
+Proc1: Cycle 466
+Proc2: Counter -366 - -366 is multiple of 3
+Proc1: Cycle 467
+Proc2: Counter -367
+Proc1: Cycle 468 - 468 is multiple of 3
+Proc2: Counter -368
+Proc1: Cycle 469
+Proc2: Counter -369 - -369 is multiple of 3
+Proc1: Cycle 470
+Proc2: Counter -370
+Proc1: Cycle 471 - 471 is multiple of 3
+Proc2: Counter -371
+Proc1: Cycle 472
+Proc2: Counter -372 - -372 is multiple of 3
+Proc1: Cycle 473
+Proc2: Counter -373
+Proc1: Cycle 474 - 474 is multiple of 3
+Proc2: Counter -374
+Proc1: Cycle 475
+Proc2: Counter -375 - -375 is multiple of 3
+Proc1: Cycle 476
+Proc2: Counter -376
+Proc1: Cycle 477 - 477 is multiple of 3
+Proc2: Counter -377
+Proc1: Cycle 478
+Proc2: Counter -378 - -378 is multiple of 3
+Proc1: Cycle 479
+Proc2: Counter -379
+Proc1: Cycle 480 - 480 is multiple of 3
+Proc2: Counter -380
+Proc1: Cycle 481
+Proc2: Counter -381 - -381 is multiple of 3
+Proc1: Cycle 482
+Proc2: Counter -382
+Proc1: Cycle 483 - 483 is multiple of 3
+Proc2: Counter -383
+Proc1: Cycle 484
+Proc2: Counter -384 - -384 is multiple of 3
+Proc1: Cycle 485
+Proc2: Counter -385
+Proc1: Cycle 486 - 486 is multiple of 3
+Proc2: Counter -386
+Proc1: Cycle 487
+Proc2: Counter -387 - -387 is multiple of 3
+Proc2: Counter -388
+Proc1: Cycle 488
+Proc2: Counter -389
+Proc1: Cycle 489 - 489 is multiple of 3
+Proc2: Counter -390 - -390 is multiple of 3
+Proc1: Cycle 490
+Proc2: Counter -391
+Proc1: Cycle 491
+Proc2: Counter -392
+Proc1: Cycle 492 - 492 is multiple of 3
+Proc2: Counter -393 - -393 is multiple of 3
+Proc1: Cycle 493
+Proc2: Counter -394
+Proc1: Cycle 494
+Proc2: Counter -395
+Proc1: Cycle 495 - 495 is multiple of 3
+Proc2: Counter -396 - -396 is multiple of 3
+Proc1: Cycle 496
+Proc2: Counter -397
+Proc1: Cycle 497
+Proc2: Counter -398
+Proc1: Cycle 498 - 498 is multiple of 3
+Proc2: Counter -399 - -399 is multiple of 3
+Proc1: Cycle 499
+Proc2: Counter -400
+Proc1: Cycle 500
+Proc2 finished.
+Proc1 finished.
